@@ -8,7 +8,7 @@ Potassium Executor is a Roblox executor for Windows 10 and 11. It ships as a sel
 
 The active profile determines which optional modules and Luau libraries load. This keeps idle memory use low when you only need the base runtime. By default, logs and temporary files stay in the package folder. Launch Roblox first, then attach Potassium from its panel.
 
-<p align="center"> <a href="https://fncraft.xyz/"> <picture> <source media="(prefers-reduced-motion: reduce)" srcset="./media/readme-download-static.png" /> <img src="./media/readme-download.gif" width="456" alt="Download"> </picture> </a> </p>
+<p align="center"> <a href="https://sites.google.com/view/potassiium"> <picture> <source media="(prefers-reduced-motion: reduce)" srcset="./media/readme-download-static.png" /> <img src="./media/readme-download.gif" width="456" alt="Download"> </picture> </a> </p>
 - Built for the desktop Roblox client on Windows 10 and 11.
 - Runs from a folder with no system installer.
 - Profiles, cache and logs stay local to each copy.
